@@ -103,4 +103,8 @@ prisma/migrations/
 
 # OS
 .DS_Store
-Thumbs.db 
+Thumbs.db
+
+# Fichiers de test
+test-*.sh
+*.test.sh 
