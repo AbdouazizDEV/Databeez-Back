@@ -57,8 +57,8 @@ export function setupSwagger(app: INestApplication) {
       },
       'JWT-auth',
     )
-    .addServer('http://localhost:3000/api/v1', 'Serveur de développement local (avec préfixe /api/v1)')
-    .addServer('https://api.databeez.africa/api/v1', 'Serveur de production (avec préfixe /api/v1)')
+    .addServer('http://localhost:3000', 'Serveur de développement local')
+    .addServer('https://api.databeez.africa', 'Serveur de production')
     .build();
 
   const document = SwaggerModule.createDocument(app, config, {
@@ -102,6 +102,8 @@ export function setupSwagger(app: INestApplication) {
       .swagger-ui .info .description { font-size: 16px; line-height: 1.6; }
       .swagger-ui .scheme-container { background: #f8f9fa; padding: 20px; border-radius: 8px; }
       .swagger-ui .auth-wrapper { background: #e8f5e8; padding: 15px; border-radius: 6px; }
+      .swagger-ui .servers { background: #e3f2fd; padding: 15px; border-radius: 6px; margin: 10px 0; }
+      .swagger-ui .servers .servers-title { font-weight: bold; color: #1976d2; }
     `,
     customJs: [
       'https://cdn.jsdelivr.net/npm/swagger-ui-dist@5.9.0/swagger-ui-bundle.js',

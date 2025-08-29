@@ -29,9 +29,6 @@ async function bootstrap() {
   // Configuration Swagger
   setupSwagger(app);
 
-  // Configuration du préfixe global
-  app.setGlobalPrefix('api/v1');
-
   const port = configService.get('PORT', 3000);
   await app.listen(port);
   
